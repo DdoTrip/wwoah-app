@@ -35,7 +35,7 @@ Me encargué de todo el proyecto: la app móvil, la web y la base de datos.
 
 - **Presenta la app** con un vídeo, pantallas reales y una lista de espera.
 - **Abre los looks compartidos:** quien recibe un enlace puede ver el vídeo sin instalar nada.
-- **Está en español e inglés** y se adapta al móvil y al ordenador.
+- **Se adapta** al móvil y al ordenador.
 
 ## Retos y cómo los resolví
 
