@@ -65,4 +65,4 @@ Me encargué de todo el proyecto: la app móvil, la web y la base de datos.
 
 Es una muestra de mi trabajo para mi portafolio. El código pertenece a la empresa y se publica con su permiso, solo para consulta: no se puede copiar ni reutilizar. He quitado las claves, los datos reales y los recursos de marca, así que el proyecto se puede leer, pero no ejecutar tal cual. De la base de datos solo se incluye un ejemplo.
 
-**Contacto:** [DdoTrip en GitHub](https://github.com/DdoTrip)
+**Contacto:** Sergio Carlos, en [LinkedIn](https://www.linkedin.com/in/sergio-carlos-dev)
