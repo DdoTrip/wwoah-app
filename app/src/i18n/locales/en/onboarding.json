@@ -1,0 +1,43 @@
+{
+  "progress": "STEP {{step}} OF {{total}}",
+  "discover": {
+    "title": "Discover",
+    "description": "Find makeup and skincare looks you'll want to try today."
+  },
+  "recreate": {
+    "title": "Recreate",
+    "description": "Open the WOAH Recipe, follow the steps at your own pace and make the look yours. It doesn't have to match."
+  },
+  "result": {
+    "title": "Result",
+    "description": "Post a video of your version. It shows with the original look and can inspire others."
+  },
+  "preferences": {
+    "title": "What inspires you?",
+    "description": "Pick the topics you like most. It helps us know which looks you're into.",
+    "note": "We'll save them when you finish."
+  },
+  "profile": {
+    "title": "Create your profile",
+    "description": "Choose a username and a photo so people recognize you when you share your results. You can change them anytime.",
+    "note": "We'll save the topics you picked when you continue.",
+    "edit": "Edit profile",
+    "editHint": "Saves your topics and opens your profile details",
+    "later": "Do it later",
+    "laterHint": "Saves your topics and continues to WWOAH"
+  },
+  "exit": "Skip the intro",
+  "exitHint": "Returns to Home without logging out",
+  "previous": "Go to the previous step",
+  "previousHint": "Return to the previous step",
+  "leaveTitle": "Skip the intro?",
+  "leaveMessage": "We won't save the topics you picked. You can start exploring WWOAH right away.",
+  "leave": "Skip",
+  "signInTitle": "Log in to continue",
+  "signInMessage": "We need your account to save the topics you picked.",
+  "saveFailedTitle": "Couldn't save your preferences",
+  "saveFailedMessage": "Check your connection and try again.",
+  "loading": "Loading",
+  "loadFailedTitle": "Couldn't load your preferences",
+  "loadFailedMessage": "Check your connection and try again."
+}

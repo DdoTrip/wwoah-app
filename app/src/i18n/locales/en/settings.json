@@ -1,0 +1,60 @@
+{
+  "title": "Settings",
+  "signedInAs": "Logged in as",
+  "emailPrivate": "Only you can see your email.",
+  "language": "Language",
+  "languageSystem": "Same as my phone",
+  "languageNote": "Videos, captions and comments stay in the language they were written in.",
+  "blockedAccounts": "Blocked accounts",
+  "communityRules": "Community rules",
+  "terms": "Terms of use",
+  "privacy": "Privacy policy",
+  "sendFeedback": "Send feedback",
+  "contact": "Contact us",
+  "signOut": "Log out",
+  "signOutFailed": "We couldn't log you out. Please try again.",
+  "usage": {
+    "label": "Share usage data",
+    "description": "Which parts of the app you use, without your name or email.",
+    "question": "Help us improve WWOAH?",
+    "explanation": "With your permission, we count which parts of the app are used, such as opening a Recipe or finishing a recreation. We don't send your name, your email or anything you write, and we don't use it for ads.",
+    "changeLater": "You can change it in Settings at any time.",
+    "allow": "Allow",
+    "deny": "Don't allow"
+  },
+  "support": {
+    "pageFailed": "We couldn't open the page",
+    "readAt": "You can read it at {{url}}",
+    "writeTo": "Write to {{email}}",
+    "writeToWith": "Write to {{email}} and include this:\n\n{{details}}",
+    "feedbackSubject": "WWOAH feedback",
+    "feedbackQuestion": "What happened, or what would you change?"
+  },
+  "blocked": {
+    "loading": "Loading blocked accounts",
+    "unblock": "Unblock",
+    "unblockHint": "Lets {{handle}} see you again",
+    "unblockTitle": "Unblock {{handle}}?",
+    "unblockMessage": "You will see each other on WWOAH again. You won't follow each other until you choose to.",
+    "unblockFailed": "Couldn't unblock this account",
+    "empty": "No blocked accounts",
+    "emptyMessage": "You can block someone from their profile, a video or a comment."
+  },
+  "deleteAccount": {
+    "title": "Delete account",
+    "everything": "Your profile, videos, recipes, comments and WOAHs are deleted for good.",
+    "results": "Results that other people made from your looks stay on their profiles, without a link to you.",
+    "irreversible": "You can't undo it, and we can't recover anything afterwards.",
+    "passwordLabel": "Enter your password to continue",
+    "passwordPlaceholder": "Your password",
+    "submit": "Delete my account",
+    "confirmTitle": "Delete your account?",
+    "deletedTitle": "Account deleted",
+    "deletedMessage": "Your account and everything in it are gone.",
+    "errors": {
+      "wrong_password": "That's not your password. Check it and try again.",
+      "offline": "You are offline. Connect and try again.",
+      "failed": "We couldn't delete your account. Try again in a moment."
+    }
+  }
+}

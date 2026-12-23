@@ -1,0 +1,48 @@
+{
+  "menuTitle": {
+    "post": "Este vídeo",
+    "comment": "Este comentario",
+    "profile": "Esta cuenta"
+  },
+  "report": {
+    "post": "Denunciar el vídeo",
+    "comment": "Denunciar el comentario",
+    "profile": "Denunciar la cuenta"
+  },
+  "question": {
+    "post": "¿Qué pasa con este vídeo?",
+    "comment": "¿Qué pasa con este comentario?",
+    "profile": "¿Qué pasa con esta cuenta?"
+  },
+  "reasons": {
+    "spam": "Spam o engaño",
+    "harassment": "Acoso u odio",
+    "sexual": "Desnudos o contenido sexual",
+    "violence": "Violencia o actos peligrosos",
+    "child_safety": "Pone en riesgo a un menor",
+    "unsafe_look": "Producto o técnica peligrosos",
+    "impersonation": "Se hace pasar por otra persona",
+    "copyright": "Usa contenido de otra persona",
+    "other": "Otro motivo"
+  },
+  "details": "Añade detalles (opcional)",
+  "detailsLabel": "Añadir detalles, opcional",
+  "send": "Enviar denuncia",
+  "reportSent": "Denuncia enviada",
+  "thanks": "Gracias por avisarnos. Revisaremos tu denuncia y no diremos quién la ha enviado.",
+  "block": "Bloquear",
+  "blockHandle": "Bloquear a {{handle}}",
+  "blockUnknown": "Bloquear esta cuenta",
+  "blockTitle": "¿Bloquear a {{handle}}?",
+  "blockTitleUnknown": "¿Bloquear esta cuenta?",
+  "blockMessage": "No os veréis en WWOAH. Se borrarán sus comentarios y sus WOAHs en tus vídeos. No le avisaremos.",
+  "blocked": "Cuenta bloqueada",
+  "blockedMessage": "{{handle}} y tú ya no os veréis. Puedes deshacerlo en Ajustes, en Cuentas bloqueadas.",
+  "blockedMessageUnknown": "Esta cuenta y tú ya no os veréis. Puedes deshacerlo en Ajustes, en Cuentas bloqueadas.",
+  "errors": {
+    "offline": "No tienes conexión. Conéctate e inténtalo de nuevo.",
+    "gone": "Esto ya no está en WWOAH.",
+    "limit": "Hoy has enviado muchas denuncias. Inténtalo mañana.",
+    "server": "Algo no ha ido bien. Inténtalo de nuevo en un momento."
+  }
+}

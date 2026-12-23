@@ -1,0 +1,76 @@
+{
+  "loading": "Loading profile",
+  "yours": "Your profile",
+  "guest": {
+    "title": "Join WWOAH",
+    "message": "Save looks, follow your favorite creators and show how yours turn out. It's free.",
+    "note": "You can keep exploring WWOAH without an account."
+  },
+  "tabs": {
+    "posts": "Posts",
+    "recreations": "Recreations",
+    "saved": "Saved"
+  },
+  "blocked": {
+    "title": "You blocked this account",
+    "message": "You won't see each other on WWOAH. You can undo it in Settings."
+  },
+  "unavailable": {
+    "title": "Profile not available",
+    "message": "This account no longer exists or you can't see it."
+  },
+  "stale": "Showing the last loaded profile. Check your connection.",
+  "photo": "Profile photo",
+  "totals": {
+    "followers_one": "Follower",
+    "followers_other": "Followers",
+    "following": "Following",
+    "woahs_one": "WOAH",
+    "woahs_other": "WOAHs",
+    "label": "{{value}} {{label}}"
+  },
+  "complete": "Complete your profile",
+  "private": {
+    "title": "This account is private",
+    "requested": "You will see their looks when they accept your request.",
+    "follow": "Follow them to see their looks."
+  },
+  "empty": {
+    "posts": "No posts yet",
+    "recreations": "No recreations yet",
+    "ownPostsTitle": "Share your first look",
+    "ownPostsMessage": "Post a video with its steps so others can recreate it.",
+    "ownRecreationsMessage": "Recreate a look, publish your result and it shows here.",
+    "savedTitle": "Save the looks you want to try",
+    "savedMessage": "Tap Save on a look to keep it here. Only you can see them.",
+    "findLook": "Find a look"
+  },
+  "edit": {
+    "title": "Edit profile",
+    "photo": "Your profile photo",
+    "changePhoto": "Change photo",
+    "addPhoto": "Add photo",
+    "username": "Username",
+    "usernameHint": "Letters, numbers, dots and underscores.",
+    "name": "Name",
+    "bio": "Bio",
+    "save": "Save profile",
+    "later": "Do it later",
+    "discardTitle": "Discard changes?",
+    "discardMessage": "Your profile changes won't be saved.",
+    "signIn": "Log in to edit your profile",
+    "loadFailed": "We couldn't load your profile",
+    "errors": {
+      "photoFailed": "We couldn't update your photo. Check your connection and try again.",
+      "saveFailed": "We couldn't save your profile. Check your connection and try again.",
+      "usernameTaken": "This username is already taken.",
+      "invalid": "Some details aren't valid. Review them and try again.",
+      "photoFormat": "Choose a JPEG or PNG photo.",
+      "photoSize": "Choose a smaller photo, up to 2 MB.",
+      "usernameMissing": "Choose a username.",
+      "usernameLength": "Use {{min}} to {{max}} characters.",
+      "usernameCharacters": "Use only letters, numbers, dots and underscores.",
+      "tooLong": "Use up to {{max}} characters."
+    }
+  }
+}

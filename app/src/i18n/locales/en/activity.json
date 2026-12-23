@@ -1,0 +1,14 @@
+{
+  "title": "Activity",
+  "loading": "Loading activity",
+  "emptyTitle": "Your activity will show up here",
+  "emptyMessage": "WOAHs, comments, new followers and recreations of your looks.",
+  "someone": "A WWOAH member",
+  "newLabel": "New. {{text}}",
+  "woahLook": "gave your look a WOAH",
+  "woahResult": "gave your result a WOAH",
+  "commentLook": "commented on your look: {{comment}}",
+  "commentResult": "commented on your result: {{comment}}",
+  "follow": "started following you",
+  "result": "recreated your look and shared the result"
+}

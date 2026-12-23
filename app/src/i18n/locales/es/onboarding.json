@@ -1,0 +1,43 @@
+{
+  "progress": "PASO {{step}} DE {{total}}",
+  "discover": {
+    "title": "Descubre",
+    "description": "Encuentra looks de maquillaje y skincare que querrás probar hoy mismo."
+  },
+  "recreate": {
+    "title": "Recreate",
+    "description": "Abre el tutorial, sigue los pasos a tu ritmo y haz tuyo el look. No tiene que quedar igual."
+  },
+  "result": {
+    "title": "Resultado",
+    "description": "Publica un vídeo con tu versión. Aparecerá junto al look original y puede inspirar a otras personas."
+  },
+  "preferences": {
+    "title": "¿Qué te inspira?",
+    "description": "Elige los temas que más te gustan. Nos ayuda a saber qué looks te interesan.",
+    "note": "Los guardaremos cuando termines."
+  },
+  "profile": {
+    "title": "Crea tu perfil",
+    "description": "Elige un nombre de usuario y una foto para que te reconozcan cuando compartas tus resultados. Puedes cambiarlos cuando quieras.",
+    "note": "Al continuar guardaremos los temas que has elegido.",
+    "edit": "Editar perfil",
+    "editHint": "Guarda tus temas y abre los datos de tu perfil",
+    "later": "Hacerlo más tarde",
+    "laterHint": "Guarda tus temas y continúa a WWOAH"
+  },
+  "exit": "Saltar la introducción",
+  "exitHint": "Vuelve a Inicio sin cerrar sesión",
+  "previous": "Ir al paso anterior",
+  "previousHint": "Vuelve al paso anterior",
+  "leaveTitle": "¿Saltar la introducción?",
+  "leaveMessage": "No guardaremos los temas que has elegido. Puedes empezar a explorar WWOAH ya.",
+  "leave": "Saltar",
+  "signInTitle": "Inicia sesión para continuar",
+  "signInMessage": "Necesitamos tu cuenta para guardar los temas que has elegido.",
+  "saveFailedTitle": "No se han podido guardar tus preferencias",
+  "saveFailedMessage": "Revisa tu conexión e inténtalo de nuevo.",
+  "loading": "Cargando",
+  "loadFailedTitle": "No se han podido cargar tus preferencias",
+  "loadFailedMessage": "Revisa tu conexión e inténtalo de nuevo."
+}

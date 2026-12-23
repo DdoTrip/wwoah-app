@@ -1,0 +1,107 @@
+{
+  "forYou": "For You",
+  "following": "Following",
+  "guest": {
+    "title": "Your favorite creators, all here",
+    "message": "Log in and follow anyone who inspires you. Their new looks will show up here.",
+    "action": "Log in"
+  },
+  "emptyFollowing": {
+    "title": "Follow anyone who inspires you",
+    "message": "Their new looks will show up here.",
+    "action": "Find creators"
+  },
+  "empty": {
+    "title": "No videos yet",
+    "message": "New looks are on their way.",
+    "action": "Refresh"
+  },
+  "offlineNotice": "You are offline. Showing videos already loaded.",
+  "loadMoreFailed": "Couldn't load more videos.",
+  "refreshFailed": "Couldn't refresh. Showing videos already loaded.",
+  "loading": "Loading videos",
+  "offlineMessage": "Connect to the internet to load videos.",
+  "loadFailed": "Couldn't load videos",
+  "unavailable": {
+    "message": "This video could not load",
+    "hint": "Reloads this video",
+    "loading": "Loading…"
+  },
+  "cta": {
+    "not_started": "Recreate",
+    "in_progress": "Continue Recreate",
+    "completed": "Show your result",
+    "result_published": "View your result",
+    "recreateThis": "Recreate this look",
+    "progress": "{{label}}, step {{step}} of {{total}}"
+  },
+  "ctaHints": {
+    "not_started": "Opens the WOAH Recipe to start",
+    "in_progress": "Opens Recreate Mode",
+    "completed": "Opens the screen to publish your result",
+    "result_published": "Opens your published result"
+  },
+  "post": {
+    "recipe": "Recipe",
+    "play": "Play video",
+    "pause": "Pause video",
+    "resultTag": "RESULT",
+    "recreatedFrom": "Recreated from",
+    "original": "original",
+    "recreatedFromLabel": "Recreated from {{handle}}, {{title}}",
+    "recreatedFromOriginalLabel": "Recreated from the original, {{title}}",
+    "originalGone": "The original look is no longer available.",
+    "recipeHint": "Opens the WOAH Recipe",
+    "comments": "Comments",
+    "commentsHint": "Opens the comments",
+    "save": "Save",
+    "saved": "Saved",
+    "share": "Share",
+    "moreHint": "Report the video or block the creator"
+  },
+  "share": {
+    "withHandle": "{{title}} by @{{username}} on WWOAH",
+    "withoutHandle": "{{title}} on WWOAH"
+  },
+  "failures": {
+    "woahOn": "Couldn't add your WOAH.",
+    "woahOff": "Couldn't remove your WOAH.",
+    "saveOn": "Couldn't save this look.",
+    "saveOff": "Couldn't remove this look from Saved.",
+    "followOn": "Couldn't follow this creator.",
+    "followOff": "Couldn't unfollow this creator.",
+    "offline": "You are offline. {{action}}",
+    "retry": "{{action}} Try again."
+  },
+  "video": {
+    "unavailable": "Video not available",
+    "blocked": "You blocked this account.",
+    "gone": "It was deleted or is no longer public.",
+    "delete": "Delete video",
+    "deleteTitle": "Delete this video?",
+    "deleteMessage": "The video, its Recipe, its WOAHs and its comments will be removed. Other people's results stay. This can't be undone.",
+    "deleteFailed": "Couldn't delete the video"
+  },
+  "comments": {
+    "title": "Comments",
+    "close": "Close comments",
+    "loading": "Loading comments",
+    "loadFailed": "We couldn't load the comments.",
+    "empty": "No comments yet. Start the conversation.",
+    "placeholder": "Add a comment…",
+    "inputLabel": "Add a comment",
+    "send": "Post comment",
+    "logIn": "Log in to comment",
+    "sendFailed": "Couldn't post your comment. Try again.",
+    "sendOffline": "You are offline. Your comment wasn't posted.",
+    "deleteOwn": "Delete your comment",
+    "deleteTitle": "Delete comment?",
+    "deleteFailed": "Couldn't delete your comment",
+    "deleteOffline": "You are offline. Try again when you're back online.",
+    "retry": "Try again.",
+    "moreAbout": "More about the comment of {{handle}}",
+    "moreHint": "Report it or block who wrote it",
+    "remaining_one": "{{count}} character left",
+    "remaining_other": "{{count}} characters left"
+  }
+}

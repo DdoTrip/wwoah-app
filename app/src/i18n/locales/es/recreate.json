@@ -1,0 +1,52 @@
+{
+  "title": "Recreate",
+  "backToRecipe": "Volver al tutorial",
+  "startFromRecipe": {
+    "title": "Empieza por el tutorial",
+    "message": "Abre el tutorial de este look para empezar a recrearlo.",
+    "action": "Abrir el tutorial"
+  },
+  "loading": "Cargando tu recreación",
+  "loadFailed": "No se ha podido cargar tu recreación",
+  "loadFailedMessage": "Tu progreso está a salvo. Revisa tu conexión e inténtalo de nuevo.",
+  "saveStatus": {
+    "saved": "Progreso guardado",
+    "saving": "Guardando…",
+    "unsaved": "Sin sincronizar"
+  },
+  "finishOffline": "No tienes conexión. Conéctate para terminar; tu progreso se conserva.",
+  "finishFailed": "No se ha podido terminar tu recreación. Inténtalo de nuevo.",
+  "savedOnPhone": "Guardado en este teléfono. Se sincronizará más tarde.",
+  "finish": "Terminar Recreate",
+  "completed": "Completado",
+  "stepOf": "Paso {{step}} de {{total}}",
+  "progress": "Progreso de Recreate",
+  "products_one": "Producto para este paso",
+  "products_many": "Productos para este paso",
+  "products_other": "Productos para este paso",
+  "note": "¿Otro tono u otro producto? También vale. Hazlo tuyo.",
+  "previous": "Anterior",
+  "previousLabel": "Paso anterior",
+  "next": "Siguiente paso",
+  "original": {
+    "title": "Look original",
+    "titleBy": "Look original · @{{username}}",
+    "watch": "Ver",
+    "watchLabel": "Ver el look original",
+    "video": "Vídeo del look original",
+    "closeVideo": "Cerrar el vídeo",
+    "loadingVideo": "Cargando el vídeo",
+    "videoFailed": "No se ha podido reproducir el vídeo. Revisa tu conexión e inténtalo de nuevo."
+  },
+  "doneScreen": {
+    "tag_one": "COMPLETADO · {{count}} de {{count}} paso",
+    "tag_many": "COMPLETADO · {{count}} de {{count}} pasos",
+    "tag_other": "COMPLETADO · {{count}} de {{count}} pasos",
+    "title": "¡Lo has conseguido!",
+    "published": "Has terminado el look y tu resultado ya está publicado.",
+    "show": "Enseña cómo te ha quedado. Tu resultado aparecerá junto al look de @{{username}}.",
+    "showUnknown": "Enseña cómo te ha quedado. Tu resultado aparecerá junto al look original.",
+    "later": "Publicarlo más tarde",
+    "review": "Repasar los pasos"
+  }
+}

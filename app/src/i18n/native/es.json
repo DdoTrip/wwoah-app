@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSPhotoLibraryUsageDescription": "WWOAH usa las fotos y los vídeos que eliges para tu foto de perfil y los looks que publicas.",
+    "NSCameraUsageDescription": "WWOAH usa la cámara para grabar los looks que publicas.",
+    "NSMicrophoneUsageDescription": "WWOAH usa el micrófono para grabar el sonido de los looks que publicas."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "yours": "Your result",
+  "finishFirst": {
+    "title": "Finish this look first",
+    "message": "Complete the recreation and then show how it turned out.",
+    "action": "Open Recipe"
+  },
+  "intro": "Show how it turned out in a video of up to {{seconds}} seconds.",
+  "linkedTo": "Based on @{{username}}'s look",
+  "original": "Original look",
+  "caption": "Caption (optional)",
+  "captionLabel": "Caption, optional",
+  "captionPlaceholder": "What did you change? Shade, products, finish…",
+  "offlineNotice": "You are offline. Your video and text are kept on this phone.",
+  "publish": "Publish Result",
+  "publishing": "Publishing…",
+  "missingVideo": "This video is no longer on your phone. Choose it again.",
+  "errors": {
+    "offline": "You are offline. Your video and text are kept on this phone. Connect and try again.",
+    "too_large": "This video is too large. Choose one under 50 MB.",
+    "invalid": "Some details aren't valid. Review them and try again.",
+    "unavailable": "The original look is no longer available, so you can't publish a result for it.",
+    "server": "We couldn't publish your result. Your video and text are kept. Try again in a moment."
+  },
+  "backToOriginal": "Back to original",
+  "backToOriginalLabel": "Back to original tutorial",
+  "delete": "Delete result",
+  "deleteTitle": "Delete your result?",
+  "deleteMessage": "The video, its WOAHs and its comments will be removed.",
+  "deleteMessageLinked": "The video, its WOAHs and its comments will be removed. Your recreation stays completed and you can publish another result.",
+  "deleteFailed": "Couldn't delete your result",
+  "published": "Result published",
+  "publishedMessage": "It now shows on the original look."
+}

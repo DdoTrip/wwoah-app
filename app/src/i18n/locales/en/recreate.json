@@ -1,0 +1,50 @@
+{
+  "title": "Recreate",
+  "backToRecipe": "Back to Recipe",
+  "startFromRecipe": {
+    "title": "Start from the Recipe",
+    "message": "Open the WOAH Recipe of this look to start recreating it.",
+    "action": "Open Recipe"
+  },
+  "loading": "Loading your recreation",
+  "loadFailed": "Couldn't load your recreation",
+  "loadFailedMessage": "Your progress is safe. Check your connection and try again.",
+  "saveStatus": {
+    "saved": "Progress saved",
+    "saving": "Saving…",
+    "unsaved": "Not synced yet"
+  },
+  "finishOffline": "You are offline. Connect to finish; your progress is kept.",
+  "finishFailed": "Couldn't finish your recreation. Try again.",
+  "savedOnPhone": "Saved on this phone. It will sync later.",
+  "finish": "Finish Recreate",
+  "completed": "Completed",
+  "stepOf": "Step {{step}} of {{total}}",
+  "progress": "Recreate progress",
+  "products_one": "Product for this step",
+  "products_other": "Products for this step",
+  "note": "Different shade or product? That still counts. Make it yours.",
+  "previous": "Previous",
+  "previousLabel": "Previous step",
+  "next": "Next step",
+  "original": {
+    "title": "Original look",
+    "titleBy": "Original look · @{{username}}",
+    "watch": "Watch",
+    "watchLabel": "Watch the original look",
+    "video": "Original look video",
+    "closeVideo": "Close video",
+    "loadingVideo": "Loading video",
+    "videoFailed": "Couldn't play this video. Check your connection and try again."
+  },
+  "doneScreen": {
+    "tag_one": "COMPLETED · {{count}} of {{count}} step",
+    "tag_other": "COMPLETED · {{count}} of {{count}} steps",
+    "title": "You did it!",
+    "published": "You finished the look and your result is live.",
+    "show": "Show how it turned out. Your result will appear with @{{username}}'s look.",
+    "showUnknown": "Show how it turned out. Your result will appear with the original look.",
+    "later": "Post it later",
+    "review": "Review steps"
+  }
+}

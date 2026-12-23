@@ -1,0 +1,34 @@
+{
+  "yours": "Tu resultado",
+  "finishFirst": {
+    "title": "Termina antes este look",
+    "message": "Completa la recreación y después enseña cómo te ha quedado.",
+    "action": "Abrir el tutorial"
+  },
+  "intro": "Enseña cómo te ha quedado en un vídeo de hasta {{seconds}} segundos.",
+  "linkedTo": "Basado en el look de @{{username}}",
+  "original": "Look original",
+  "caption": "Descripción (opcional)",
+  "captionLabel": "Descripción, opcional",
+  "captionPlaceholder": "¿Qué has cambiado? Tono, productos, acabado…",
+  "offlineNotice": "No tienes conexión. Tu vídeo y tu texto se conservan en este teléfono.",
+  "publish": "Publicar resultado",
+  "publishing": "Publicando…",
+  "missingVideo": "Este vídeo ya no está en tu teléfono. Elígelo otra vez.",
+  "errors": {
+    "offline": "No tienes conexión. Tu vídeo y tu texto se conservan en este teléfono. Conéctate e inténtalo de nuevo.",
+    "too_large": "Este vídeo pesa demasiado. Elige uno de menos de 50 MB.",
+    "invalid": "Hay datos que no son válidos. Revísalos e inténtalo de nuevo.",
+    "unavailable": "El look original ya no está disponible y no se puede publicar un resultado.",
+    "server": "No hemos podido publicar tu resultado. Tu vídeo y tu texto se conservan. Inténtalo de nuevo en un momento."
+  },
+  "backToOriginal": "Ir al original",
+  "backToOriginalLabel": "Ir al tutorial original",
+  "delete": "Borrar el resultado",
+  "deleteTitle": "¿Borrar tu resultado?",
+  "deleteMessage": "Se borrarán el vídeo, sus WOAHs y sus comentarios.",
+  "deleteMessageLinked": "Se borrarán el vídeo, sus WOAHs y sus comentarios. Tu recreación seguirá completada y podrás publicar otro resultado.",
+  "deleteFailed": "No se ha podido borrar tu resultado",
+  "published": "Resultado publicado",
+  "publishedMessage": "Ya aparece en el look original."
+}

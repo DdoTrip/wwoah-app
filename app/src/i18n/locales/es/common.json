@@ -1,0 +1,125 @@
+{
+  "tryAgain": "Reintentar",
+  "tryAgainSoon": "Inténtalo de nuevo en un momento.",
+  "cancel": "Cancelar",
+  "delete": "Borrar",
+  "remove": "Quitar",
+  "discard": "Descartar",
+  "close": "Cerrar",
+  "back": "Atrás",
+  "more": "Más",
+  "done": "Listo",
+  "continue": "Continuar",
+  "optional": "Opcional",
+  "createAccount": "Crear cuenta",
+  "signIn": "Iniciar sesión",
+  "keepEditing": "Seguir editando",
+  "keepDiscovering": "Seguir descubriendo",
+  "cannotBeUndone": "No se puede deshacer.",
+  "maxCharacters": "Hasta {{max}} caracteres",
+  "soundOn": "Activar el sonido",
+  "soundOff": "Silenciar",
+  "member": "Miembro de WWOAH",
+  "creator": "Creador de WWOAH",
+  "hints": {
+    "opensSignIn": "Abre el inicio de sesión",
+    "opensProfile": "Abre el perfil",
+    "opensVideo": "Abre el vídeo",
+    "opensOriginalRecipe": "Abre el tutorial original"
+  },
+  "notFound": {
+    "title": "No encontramos esta página",
+    "message": "Puede que el enlace esté mal escrito o que ya no exista.",
+    "action": "Ir a Inicio"
+  },
+  "photoOf": "Foto de {{handle}}",
+  "profilePhotoOf": "Foto de perfil de {{handle}}",
+  "openProfileOf": "Abrir el perfil de {{handle}}",
+  "errors": {
+    "generic": "Algo no ha ido bien. Revisa tu conexión e inténtalo de nuevo.",
+    "server": "Hemos tenido un problema. Inténtalo de nuevo en un momento.",
+    "connection": "Revisa tu conexión e inténtalo de nuevo.",
+    "cannotConnect": "No hemos podido conectar. Revisa tu conexión e inténtalo de nuevo.",
+    "tooManyRequests": "Demasiados intentos. Espera unos minutos y vuelve a probar.",
+    "offlineTitle": "Sin conexión",
+    "offline": "No tienes conexión. Conéctate e inténtalo de nuevo.",
+    "connectAndRetry": "Conéctate a internet e inténtalo de nuevo.",
+    "loadFailed": "No se ha podido cargar"
+  },
+  "list": {
+    "loadingMore": "Cargando más",
+    "loadMoreFailed": "No se ha podido cargar más.",
+    "loadMoreOffline": "No tienes conexión. No se ha podido cargar más.",
+    "stale": "Te mostramos lo último que se cargó.",
+    "staleOffline": "No tienes conexión. Te mostramos lo último que se cargó."
+  },
+  "tabs": {
+    "home": "Inicio",
+    "discover": "Descubrir",
+    "create": "Crear",
+    "activity": "Actividad",
+    "activityNew": "Actividad, {{unread}} sin ver",
+    "profile": "Perfil"
+  },
+  "categories": {
+    "makeup": "Maquillaje",
+    "skincare": "Skincare",
+    "natural": "Natural",
+    "glam": "Glam",
+    "eyes": "Ojos",
+    "lips": "Labios"
+  },
+  "difficulty": {
+    "1": "Básica",
+    "2": "Fácil",
+    "3": "Media",
+    "4": "Avanzada",
+    "5": "Experta"
+  },
+  "look": {
+    "untitled": "Look sin título",
+    "result": "Resultado",
+    "resultOf": "Resultado, {{title}}",
+    "loading": "Cargando looks",
+    "create": "Crear un look"
+  },
+  "minutes": "{{value}} min",
+  "count": {
+    "thousands": "{{value}} mil",
+    "millions": "{{value}} M"
+  },
+  "age": {
+    "now": "ahora",
+    "minutes": "{{value}} min",
+    "hours": "{{value}} h",
+    "days": "{{value}} d",
+    "weeks": "{{value}} sem"
+  },
+  "steps_one": "{{count}} paso",
+  "steps_many": "{{count}} pasos",
+  "steps_other": "{{count}} pasos",
+  "follow": {
+    "none": "Seguir",
+    "following": "Siguiendo",
+    "requested": "Solicitado",
+    "noneLabel": "Seguir a {{handle}}",
+    "followingLabel": "Siguiendo a {{handle}}",
+    "requestedLabel": "Solicitud enviada a {{handle}}",
+    "unfollow": "Dejar de seguir",
+    "unfollowTitle": "¿Dejar de seguir a {{handle}}?",
+    "unfollowTitleUnknown": "¿Dejar de seguir esta cuenta?"
+  },
+  "video": {
+    "change": "Cambiar vídeo",
+    "choose": "Elegir un vídeo",
+    "record": "Grabar un vídeo",
+    "preview": "Vista previa del vídeo elegido",
+    "uploading": "Subiendo el vídeo",
+    "uploadingPercent": "Subiendo {{percent}} %",
+    "openFailed": "No hemos podido abrir tus vídeos. Inténtalo de nuevo.",
+    "permission_denied": "Permite el acceso a la cámara en los ajustes del teléfono para grabar un vídeo.",
+    "too_long": "Los vídeos pueden durar hasta {{seconds}} segundos. Recórtalo e inténtalo de nuevo.",
+    "too_large": "Este vídeo pesa demasiado. Elige uno de menos de 50 MB.",
+    "unsupported": "Este formato de vídeo no es compatible. Prueba con otro vídeo."
+  }
+}

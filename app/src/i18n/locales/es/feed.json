@@ -1,0 +1,108 @@
+{
+  "forYou": "Para ti",
+  "following": "Siguiendo",
+  "guest": {
+    "title": "Tus creadores favoritos, aquí",
+    "message": "Inicia sesión y sigue a quien te inspire. Sus nuevos looks aparecerán aquí.",
+    "action": "Iniciar sesión"
+  },
+  "emptyFollowing": {
+    "title": "Sigue a quien te inspire",
+    "message": "Sus nuevos looks aparecerán aquí.",
+    "action": "Buscar creadores"
+  },
+  "empty": {
+    "title": "Aún no hay vídeos",
+    "message": "Pronto habrá nuevos looks.",
+    "action": "Actualizar"
+  },
+  "offlineNotice": "No tienes conexión. Te mostramos los vídeos ya cargados.",
+  "loadMoreFailed": "No se han podido cargar más vídeos.",
+  "refreshFailed": "No se ha podido actualizar. Te mostramos los vídeos ya cargados.",
+  "loading": "Cargando vídeos",
+  "offlineMessage": "Conéctate a internet para cargar los vídeos.",
+  "loadFailed": "No se han podido cargar los vídeos",
+  "unavailable": {
+    "message": "No se ha podido cargar este vídeo",
+    "hint": "Vuelve a cargar este vídeo",
+    "loading": "Cargando…"
+  },
+  "cta": {
+    "not_started": "Recreate",
+    "in_progress": "Seguir con Recreate",
+    "completed": "Enseña tu resultado",
+    "result_published": "Ver tu resultado",
+    "recreateThis": "Recrear este look",
+    "progress": "{{label}}, paso {{step}} de {{total}}"
+  },
+  "ctaHints": {
+    "not_started": "Abre el tutorial para empezar",
+    "in_progress": "Abre Recreate",
+    "completed": "Abre la pantalla para publicar tu resultado",
+    "result_published": "Abre tu resultado publicado"
+  },
+  "post": {
+    "recipe": "Tutorial",
+    "play": "Reproducir el vídeo",
+    "pause": "Pausar el vídeo",
+    "resultTag": "RESULTADO",
+    "recreatedFrom": "Recreado de",
+    "original": "original",
+    "recreatedFromLabel": "Recreado de {{handle}}, {{title}}",
+    "recreatedFromOriginalLabel": "Recreado del original, {{title}}",
+    "originalGone": "El look original ya no está disponible.",
+    "recipeHint": "Abre el tutorial",
+    "comments": "Comentarios",
+    "commentsHint": "Abre los comentarios",
+    "save": "Guardar",
+    "saved": "Guardado",
+    "share": "Compartir",
+    "moreHint": "Denuncia el vídeo o bloquea a quien lo publicó"
+  },
+  "share": {
+    "withHandle": "{{title}}, de @{{username}}, en WWOAH",
+    "withoutHandle": "{{title}}, en WWOAH"
+  },
+  "failures": {
+    "woahOn": "No se ha podido añadir tu WOAH.",
+    "woahOff": "No se ha podido quitar tu WOAH.",
+    "saveOn": "No se ha podido guardar este look.",
+    "saveOff": "No se ha podido quitar este look de Guardados.",
+    "followOn": "No se ha podido seguir a esta cuenta.",
+    "followOff": "No se ha podido dejar de seguir a esta cuenta.",
+    "offline": "No tienes conexión. {{action}}",
+    "retry": "{{action}} Inténtalo de nuevo."
+  },
+  "video": {
+    "unavailable": "Vídeo no disponible",
+    "blocked": "Has bloqueado esta cuenta.",
+    "gone": "Se ha borrado o ya no es público.",
+    "delete": "Borrar el vídeo",
+    "deleteTitle": "¿Borrar este vídeo?",
+    "deleteMessage": "Se borrarán el vídeo, sus pasos, sus WOAHs y sus comentarios. Los resultados de otras personas se conservan. No se puede deshacer.",
+    "deleteFailed": "No se ha podido borrar el vídeo"
+  },
+  "comments": {
+    "title": "Comentarios",
+    "close": "Cerrar los comentarios",
+    "loading": "Cargando comentarios",
+    "loadFailed": "No hemos podido cargar los comentarios.",
+    "empty": "Aún no hay comentarios. ¿Empiezas tú?",
+    "placeholder": "Añade un comentario…",
+    "inputLabel": "Añadir un comentario",
+    "send": "Publicar el comentario",
+    "logIn": "Inicia sesión para comentar",
+    "sendFailed": "No se ha podido publicar tu comentario. Inténtalo de nuevo.",
+    "sendOffline": "No tienes conexión. Tu comentario no se ha publicado.",
+    "deleteOwn": "Borrar tu comentario",
+    "deleteTitle": "¿Borrar el comentario?",
+    "deleteFailed": "No se ha podido borrar tu comentario",
+    "deleteOffline": "No tienes conexión. Inténtalo cuando la recuperes.",
+    "retry": "Inténtalo de nuevo.",
+    "moreAbout": "Más opciones del comentario de {{handle}}",
+    "moreHint": "Denúncialo o bloquea a quien lo escribió",
+    "remaining_one": "Queda {{count}} carácter",
+    "remaining_many": "Quedan {{count}} caracteres",
+    "remaining_other": "Quedan {{count}} caracteres"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Community rules",
+  "accept": "I'm {{age}} or older and I accept",
+  "saveFailed": "We couldn't save it. Try again in a moment.",
+  "acceptFirst": "Accept the Community rules to publish.",
+  "refused": "Some words go against the Community rules. Change the text and try again.",
+  "ask": {
+    "title": "Accept the Community rules first",
+    "message": "You only have to do it once. Then come back and publish.",
+    "notNow": "Not now",
+    "read": "Read the rules"
+  },
+  "intro": "WWOAH is for sharing looks and helping others recreate them. These rules keep it safe for everyone. If you break them we can remove what you posted or close your account.",
+  "sections": [
+    {
+      "title": "Who can join",
+      "items": [
+        "You must be {{age}} or older.",
+        "Use one account that is really yours. Don't pretend to be another person or brand."
+      ]
+    },
+    {
+      "title": "What you post",
+      "items": [
+        "Post videos you made yourself, or that you have permission to use. That includes the music.",
+        "If other people appear in your video, make sure they agree.",
+        "Say so clearly when a brand paid you or gave you a product.",
+        "What you post is still yours. You let WWOAH show it in the app and on its website until you delete it."
+      ]
+    },
+    {
+      "title": "Never allowed",
+      "items": [
+        "Harassment, threats, hate, or comments that humiliate someone for how they look.",
+        "Nudity or sexual content, including fake images of real people.",
+        "Anything that sexualizes or endangers a minor. We report it to the authorities.",
+        "Violence, self-harm, or encouraging eating disorders.",
+        "Scams, spam, or selling illegal products."
+      ]
+    },
+    {
+      "title": "Beauty safety",
+      "items": [
+        "Don't show techniques or products that can hurt someone without a clear warning.",
+        "Don't promise medical results. A look is not a treatment.",
+        "When you recreate a look, read the product's instructions and test it on a small area first. Stop if it hurts."
+      ]
+    },
+    {
+      "title": "When something is wrong",
+      "items": [
+        "Report it from the ••• menu of a video, comment or profile. We review every report and don't say who sent it.",
+        "Block anyone you don't want to see. They won't be told.",
+        "If we removed something of yours and you disagree, write to {{email}}."
+      ]
+    }
+  ]
+}

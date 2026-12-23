@@ -1,0 +1,78 @@
+{
+  "loading": "Cargando el perfil",
+  "yours": "Tu perfil",
+  "guest": {
+    "title": "Únete a WWOAH",
+    "message": "Guarda looks, sigue a tus creadores favoritos y enseña cómo te quedan a ti. Es gratis.",
+    "note": "Puedes seguir explorando WWOAH sin cuenta."
+  },
+  "tabs": {
+    "posts": "Looks",
+    "recreations": "Recreaciones",
+    "saved": "Guardados"
+  },
+  "blocked": {
+    "title": "Has bloqueado esta cuenta",
+    "message": "No os veréis en WWOAH. Puedes deshacerlo en Ajustes."
+  },
+  "unavailable": {
+    "title": "Perfil no disponible",
+    "message": "Esta cuenta ya no existe o no puedes verla."
+  },
+  "stale": "Te mostramos lo último que se cargó. Revisa tu conexión.",
+  "photo": "Foto de perfil",
+  "totals": {
+    "followers_one": "Seguidor",
+    "followers_many": "Seguidores",
+    "followers_other": "Seguidores",
+    "following": "Seguidos",
+    "woahs_one": "WOAH",
+    "woahs_many": "WOAHs",
+    "woahs_other": "WOAHs",
+    "label": "{{value}} {{label}}"
+  },
+  "complete": "Completa tu perfil",
+  "private": {
+    "title": "Esta cuenta es privada",
+    "requested": "Verás sus looks cuando acepte tu solicitud.",
+    "follow": "Sigue esta cuenta para ver sus looks."
+  },
+  "empty": {
+    "posts": "Aún no hay looks",
+    "recreations": "Aún no hay recreaciones",
+    "ownPostsTitle": "Comparte tu primer look",
+    "ownPostsMessage": "Publica un vídeo con sus pasos para que otras personas lo recreen.",
+    "ownRecreationsMessage": "Recrea un look, publica tu resultado y aparecerá aquí.",
+    "savedTitle": "Guarda los looks que quieras probar",
+    "savedMessage": "Pulsa Guardar en un look y lo tendrás aquí. Solo tú puedes verlos.",
+    "findLook": "Buscar un look"
+  },
+  "edit": {
+    "title": "Editar perfil",
+    "photo": "Tu foto de perfil",
+    "changePhoto": "Cambiar foto",
+    "addPhoto": "Añadir foto",
+    "username": "Nombre de usuario",
+    "usernameHint": "Letras, números, puntos y guiones bajos.",
+    "name": "Nombre",
+    "bio": "Biografía",
+    "save": "Guardar perfil",
+    "later": "Hacerlo más tarde",
+    "discardTitle": "¿Descartar los cambios?",
+    "discardMessage": "No se guardarán los cambios de tu perfil.",
+    "signIn": "Inicia sesión para editar tu perfil",
+    "loadFailed": "No hemos podido cargar tu perfil",
+    "errors": {
+      "photoFailed": "No hemos podido cambiar tu foto. Revisa tu conexión e inténtalo de nuevo.",
+      "saveFailed": "No hemos podido guardar tu perfil. Revisa tu conexión e inténtalo de nuevo.",
+      "usernameTaken": "Este nombre de usuario ya está en uso.",
+      "invalid": "Hay datos que no son válidos. Revísalos e inténtalo de nuevo.",
+      "photoFormat": "Elige una foto JPEG o PNG.",
+      "photoSize": "Elige una foto más pequeña, de hasta 2 MB.",
+      "usernameMissing": "Elige un nombre de usuario.",
+      "usernameLength": "Usa entre {{min}} y {{max}} caracteres.",
+      "usernameCharacters": "Usa solo letras, números, puntos y guiones bajos.",
+      "tooLong": "Usa {{max}} caracteres como máximo."
+    }
+  }
+}

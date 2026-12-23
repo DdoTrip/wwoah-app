@@ -1,0 +1,26 @@
+{
+  "title": "WOAH RECIPE",
+  "loading": "Loading recipe",
+  "loadFailed": "Couldn't load this recipe",
+  "unavailable": "Recipe not available",
+  "unavailableMessage": "This look has no recipe or is no longer available.",
+  "backToVideo": "Back to video",
+  "close": "Close recipe",
+  "by": "by",
+  "time": "Time",
+  "difficulty": "Difficulty",
+  "steps": "Steps",
+  "products": "Products",
+  "stepNumber": "Step {{number}}",
+  "guide": "Use this as a guide. Make it yours.",
+  "start": "Start Recreate",
+  "startOffline": "You are offline. Connect to start this look.",
+  "startFailed": "Couldn't start this look. Try again.",
+  "results": {
+    "title": "Results",
+    "subtitle": "How others recreated this look",
+    "by": "Result by @{{username}}",
+    "byUnknown": "Result by a WWOAH creator",
+    "creator": "Creator"
+  }
+}

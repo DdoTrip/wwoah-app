@@ -1,0 +1,20 @@
+{
+  "searchPlaceholder": "Search looks, techniques, creators",
+  "searchLabel": "Search looks, techniques and creators",
+  "clear": "Clear search",
+  "looks": "Looks",
+  "creators": "Creators",
+  "trending": "Trending looks",
+  "emptyTitle": "New looks are on their way",
+  "emptyMessage": "Come back soon, or publish the first one.",
+  "noLooksFor": "No looks for “{{query}}”",
+  "noLooksForIn": "No looks for “{{query}}” in {{category}}",
+  "noLooksIn": "No looks in {{category}} yet",
+  "noLooks": "No looks yet",
+  "tryAnother": "Try another word or explore everything.",
+  "exploreMeanwhile": "Explore everything meanwhile.",
+  "showAll": "Show all looks",
+  "noCreators": "No creators for “{{query}}”",
+  "checkSpelling": "Check the spelling or look for their name.",
+  "loadingCreators": "Loading creators"
+}

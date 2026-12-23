@@ -1,0 +1,48 @@
+{
+  "menuTitle": {
+    "post": "This video",
+    "comment": "This comment",
+    "profile": "This account"
+  },
+  "report": {
+    "post": "Report video",
+    "comment": "Report comment",
+    "profile": "Report account"
+  },
+  "question": {
+    "post": "What's wrong with this video?",
+    "comment": "What's wrong with this comment?",
+    "profile": "What's wrong with this account?"
+  },
+  "reasons": {
+    "spam": "Spam or misleading",
+    "harassment": "Bullying or hate",
+    "sexual": "Nudity or sexual content",
+    "violence": "Violence or dangerous acts",
+    "child_safety": "Puts a minor at risk",
+    "unsafe_look": "Unsafe product or technique",
+    "impersonation": "Pretends to be someone else",
+    "copyright": "Uses someone else's content",
+    "other": "Something else"
+  },
+  "details": "Add details (optional)",
+  "detailsLabel": "Add details, optional",
+  "send": "Send report",
+  "reportSent": "Report sent",
+  "thanks": "Thanks for telling us. We'll review it, and we won't say who sent it.",
+  "block": "Block",
+  "blockHandle": "Block {{handle}}",
+  "blockUnknown": "Block this account",
+  "blockTitle": "Block {{handle}}?",
+  "blockTitleUnknown": "Block this account?",
+  "blockMessage": "You won't see each other on WWOAH. Their comments and WOAHs on your videos will be deleted. We won't tell them.",
+  "blocked": "Account blocked",
+  "blockedMessage": "You and {{handle}} won't see each other anymore. You can undo it in Settings, under Blocked accounts.",
+  "blockedMessageUnknown": "You and this account won't see each other anymore. You can undo it in Settings, under Blocked accounts.",
+  "errors": {
+    "offline": "You are offline. Connect and try again.",
+    "gone": "This is no longer on WWOAH.",
+    "limit": "You've sent a lot of reports today. Try again tomorrow.",
+    "server": "Something went wrong. Try again in a moment."
+  }
+}

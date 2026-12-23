@@ -1,0 +1,58 @@
+{
+  "title": "Normas de la comunidad",
+  "accept": "Tengo {{age}} años o más y acepto",
+  "saveFailed": "No hemos podido guardarlo. Inténtalo de nuevo en un momento.",
+  "acceptFirst": "Acepta las Normas de la comunidad para publicar.",
+  "refused": "Hay palabras que van contra las Normas de la comunidad. Cambia el texto e inténtalo de nuevo.",
+  "ask": {
+    "title": "Acepta antes las Normas de la comunidad",
+    "message": "Solo tienes que hacerlo una vez. Después, vuelve y publica.",
+    "notNow": "Ahora no",
+    "read": "Leer las normas"
+  },
+  "intro": "WWOAH es para compartir looks y ayudar a otras personas a recrearlos. Estas normas hacen que sea un lugar seguro. Si las incumples, podemos retirar lo que publicaste o cerrar tu cuenta.",
+  "sections": [
+    {
+      "title": "Quién puede entrar",
+      "items": [
+        "Tienes que tener {{age}} años o más.",
+        "Usa una sola cuenta y que sea tuya de verdad. No te hagas pasar por otra persona o marca."
+      ]
+    },
+    {
+      "title": "Qué puedes publicar",
+      "items": [
+        "Publica vídeos hechos por ti o que tengas permiso para usar. Eso incluye la música.",
+        "Si salen otras personas, asegúrate de que están de acuerdo.",
+        "Dilo con claridad cuando una marca te haya pagado o te haya regalado un producto.",
+        "Lo que publicas sigue siendo tuyo. Dejas que WWOAH lo muestre en la app y en su web hasta que lo borres."
+      ]
+    },
+    {
+      "title": "Lo que nunca se permite",
+      "items": [
+        "Acoso, amenazas, odio o comentarios que humillen a alguien por su aspecto.",
+        "Desnudos o contenido sexual, incluidas las imágenes falsas de personas reales.",
+        "Cualquier cosa que sexualice o ponga en peligro a un menor. Lo comunicamos a las autoridades.",
+        "Violencia, autolesiones o promover trastornos de la alimentación.",
+        "Estafas, spam o venta de productos ilegales."
+      ]
+    },
+    {
+      "title": "Belleza segura",
+      "items": [
+        "No enseñes técnicas o productos que puedan hacer daño sin avisarlo con claridad.",
+        "No prometas resultados médicos. Un look no es un tratamiento.",
+        "Al recrear un look, lee las instrucciones del producto y pruébalo antes en una zona pequeña. Para si te duele."
+      ]
+    },
+    {
+      "title": "Cuando algo va mal",
+      "items": [
+        "Denúncialo desde el menú ••• de un vídeo, un comentario o un perfil. Revisamos todas las denuncias y no decimos quién las envió.",
+        "Bloquea a quien no quieras ver. No se le avisará.",
+        "Si retiramos algo tuyo y no estás de acuerdo, escribe a {{email}}."
+      ]
+    }
+  ]
+}

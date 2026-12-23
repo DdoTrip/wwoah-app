@@ -1,0 +1,124 @@
+{
+  "tryAgain": "Try again",
+  "tryAgainSoon": "Try again in a moment.",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "remove": "Remove",
+  "discard": "Discard",
+  "close": "Close",
+  "back": "Back",
+  "more": "More",
+  "done": "Done",
+  "continue": "Continue",
+  "optional": "Optional",
+  "createAccount": "Create account",
+  "signIn": "Log in",
+  "keepEditing": "Keep editing",
+  "keepDiscovering": "Keep discovering",
+  "cannotBeUndone": "This can't be undone.",
+  "maxCharacters": "Up to {{max}} characters",
+  "soundOn": "Turn sound on",
+  "soundOff": "Turn sound off",
+  "member": "WWOAH member",
+  "creator": "WWOAH creator",
+  "hints": {
+    "opensSignIn": "Opens log in",
+    "opensProfile": "Opens the profile",
+    "opensVideo": "Opens the video",
+    "opensOriginalRecipe": "Opens the original WOAH Recipe"
+  },
+  "notFound": {
+    "title": "We can't find this page",
+    "message": "The link may be mistyped or no longer exist.",
+    "action": "Go to Home"
+  },
+  "photoOf": "{{handle}} photo",
+  "profilePhotoOf": "{{handle}} profile photo",
+  "openProfileOf": "Open the profile of {{handle}}",
+  "errors": {
+    "generic": "Something went wrong. Check your connection and try again.",
+    "server": "Something went wrong on our side. Try again in a moment.",
+    "connection": "Check your connection and try again.",
+    "cannotConnect": "We couldn't connect. Check your connection and try again.",
+    "tooManyRequests": "Too many requests. Please wait a few minutes and try again.",
+    "offlineTitle": "You are offline",
+    "offline": "You are offline. Connect and try again.",
+    "connectAndRetry": "Connect to the internet and try again.",
+    "loadFailed": "Couldn't load this"
+  },
+  "list": {
+    "loadingMore": "Loading more",
+    "loadMoreFailed": "Couldn't load more.",
+    "loadMoreOffline": "You are offline. Couldn't load more.",
+    "stale": "Showing what was already loaded.",
+    "staleOffline": "You are offline. Showing what was already loaded."
+  },
+  "tabs": {
+    "home": "Home",
+    "discover": "Discover",
+    "create": "Create",
+    "activity": "Activity",
+    "activityNew": "Activity, {{unread}} new",
+    "profile": "Profile"
+  },
+  "categories": {
+    "makeup": "Makeup",
+    "skincare": "Skincare",
+    "natural": "Natural",
+    "glam": "Glam",
+    "eyes": "Eyes",
+    "lips": "Lips"
+  },
+  "difficulty": {
+    "1": "Beginner",
+    "2": "Easy",
+    "3": "Medium",
+    "4": "Advanced",
+    "5": "Expert"
+  },
+  "look": {
+    "untitled": "Untitled look",
+    "result": "Result",
+    "resultOf": "Result, {{title}}",
+    "loading": "Loading looks",
+    "create": "Create a look"
+  },
+  "minutes": "{{value}} min",
+  "count": {
+    "thousands": "{{value}}K",
+    "millions": "{{value}}M"
+  },
+  "age": {
+    "now": "now",
+    "minutes": "{{value}}m",
+    "hours": "{{value}}h",
+    "days": "{{value}}d",
+    "weeks": "{{value}}w"
+  },
+  "steps_one": "{{count}} step",
+  "steps_other": "{{count}} steps",
+  "follow": {
+    "none": "Follow",
+    "following": "Following",
+    "requested": "Requested",
+    "noneLabel": "Follow {{handle}}",
+    "followingLabel": "Following {{handle}}",
+    "requestedLabel": "Follow request sent to {{handle}}",
+    "unfollow": "Unfollow",
+    "unfollowTitle": "Unfollow {{handle}}?",
+    "unfollowTitleUnknown": "Unfollow this creator?"
+  },
+  "video": {
+    "change": "Change video",
+    "choose": "Choose a video",
+    "record": "Record a video",
+    "preview": "Selected video preview",
+    "uploading": "Uploading video",
+    "uploadingPercent": "Uploading {{percent}}%",
+    "openFailed": "We couldn't open your videos. Try again.",
+    "permission_denied": "Allow camera access in Settings to record a video.",
+    "too_long": "Videos can be up to {{seconds}} seconds. Trim it and try again.",
+    "too_large": "This video is too large. Choose one under 50 MB.",
+    "unsupported": "This video format isn't supported. Try another video."
+  }
+}

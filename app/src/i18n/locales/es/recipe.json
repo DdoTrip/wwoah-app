@@ -1,0 +1,26 @@
+{
+  "title": "TUTORIAL",
+  "loading": "Cargando el tutorial",
+  "loadFailed": "No se ha podido cargar el tutorial",
+  "unavailable": "Tutorial no disponible",
+  "unavailableMessage": "Este look no tiene tutorial o ya no está disponible.",
+  "backToVideo": "Volver al vídeo",
+  "close": "Cerrar el tutorial",
+  "by": "de",
+  "time": "Tiempo",
+  "difficulty": "Dificultad",
+  "steps": "Pasos",
+  "products": "Productos",
+  "stepNumber": "Paso {{number}}",
+  "guide": "Úsalo como guía. Hazlo tuyo.",
+  "start": "Empezar Recreate",
+  "startOffline": "No tienes conexión. Conéctate para empezar este look.",
+  "startFailed": "No se ha podido empezar este look. Inténtalo de nuevo.",
+  "results": {
+    "title": "Resultados",
+    "subtitle": "Así lo han recreado otras personas",
+    "by": "Resultado de @{{username}}",
+    "byUnknown": "Resultado de un miembro de WWOAH",
+    "creator": "Miembro"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Ajustes",
+  "signedInAs": "Has iniciado sesión como",
+  "emailPrivate": "Solo tú puedes ver tu email.",
+  "language": "Idioma",
+  "languageSystem": "El de mi teléfono",
+  "languageNote": "Los vídeos, las descripciones y los comentarios se quedan en el idioma en que se escribieron.",
+  "blockedAccounts": "Cuentas bloqueadas",
+  "communityRules": "Normas de la comunidad",
+  "terms": "Términos de uso",
+  "privacy": "Política de privacidad",
+  "sendFeedback": "Danos tu opinión",
+  "contact": "Contacto",
+  "signOut": "Cerrar sesión",
+  "signOutFailed": "No hemos podido cerrar tu sesión. Inténtalo de nuevo.",
+  "usage": {
+    "label": "Compartir datos de uso",
+    "description": "Qué partes de la app usas, sin tu nombre ni tu email.",
+    "question": "¿Nos ayudas a mejorar WWOAH?",
+    "explanation": "Con tu permiso, contamos qué partes de la app se usan, como abrir un tutorial o terminar una recreación. No enviamos tu nombre, tu email ni nada de lo que escribes, y no lo usamos para anuncios.",
+    "changeLater": "Puedes cambiarlo en Ajustes cuando quieras.",
+    "allow": "Permitir",
+    "deny": "No permitir"
+  },
+  "support": {
+    "pageFailed": "No hemos podido abrir la página",
+    "readAt": "Puedes leerla en {{url}}",
+    "writeTo": "Escribe a {{email}}",
+    "writeToWith": "Escribe a {{email}} e incluye esto:\n\n{{details}}",
+    "feedbackSubject": "Opinión sobre WWOAH",
+    "feedbackQuestion": "¿Qué ha pasado o qué cambiarías?"
+  },
+  "blocked": {
+    "loading": "Cargando cuentas bloqueadas",
+    "unblock": "Desbloquear",
+    "unblockHint": "Permite que {{handle}} vuelva a verte",
+    "unblockTitle": "¿Desbloquear a {{handle}}?",
+    "unblockMessage": "Volveréis a veros en WWOAH. No os seguiréis hasta que lo decidáis.",
+    "unblockFailed": "No se ha podido desbloquear esta cuenta",
+    "empty": "No has bloqueado a nadie",
+    "emptyMessage": "Puedes bloquear a alguien desde su perfil, un vídeo o un comentario."
+  },
+  "deleteAccount": {
+    "title": "Borrar cuenta",
+    "everything": "Tu perfil, tus vídeos, tus tutoriales, tus comentarios y tus WOAHs se borran para siempre.",
+    "results": "Los resultados que otras personas hicieron a partir de tus looks siguen en sus perfiles, sin ningún enlace a ti.",
+    "irreversible": "No se puede deshacer y después no podremos recuperar nada.",
+    "passwordLabel": "Escribe tu contraseña para continuar",
+    "passwordPlaceholder": "Tu contraseña",
+    "submit": "Borrar mi cuenta",
+    "confirmTitle": "¿Borrar tu cuenta?",
+    "deletedTitle": "Cuenta borrada",
+    "deletedMessage": "Tu cuenta y todo lo que había en ella se han borrado.",
+    "errors": {
+      "wrong_password": "Esa no es tu contraseña. Revísala e inténtalo de nuevo.",
+      "offline": "No tienes conexión. Conéctate e inténtalo de nuevo.",
+      "failed": "No hemos podido borrar tu cuenta. Inténtalo de nuevo en un momento."
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "searchPlaceholder": "Busca looks, técnicas, creadores",
+  "searchLabel": "Busca looks, técnicas y creadores",
+  "clear": "Borrar la búsqueda",
+  "looks": "Looks",
+  "creators": "Creadores",
+  "trending": "Looks del momento",
+  "emptyTitle": "Pronto habrá nuevos looks",
+  "emptyMessage": "Vuelve pronto o publica el primero.",
+  "noLooksFor": "No hay looks de «{{query}}»",
+  "noLooksForIn": "No hay looks de «{{query}}» en {{category}}",
+  "noLooksIn": "Aún no hay looks en {{category}}",
+  "noLooks": "Aún no hay looks",
+  "tryAnother": "Prueba con otra palabra o explora todos los looks.",
+  "exploreMeanwhile": "Mientras tanto, explora todos los looks.",
+  "showAll": "Ver todos los looks",
+  "noCreators": "No hay creadores para «{{query}}»",
+  "checkSpelling": "Revisa cómo se escribe o busca por su nombre.",
+  "loadingCreators": "Cargando creadores"
+}
