@@ -11,9 +11,16 @@ App para iPhone y Android, web y base de datos. En pruebas internas, todavía si
   <img src="capturas/resultado.jpg" width="200" alt="Resultado publicado">
 </p>
 
+**La web**
+
+<p align="center">
+  <img src="capturas/web-portada.jpg" width="410" alt="Portada de la web">
+  <img src="capturas/web-video.jpg" width="410" alt="Vídeo de presentación en la web">
+</p>
+
 ## Mi papel
 
-Desarrollé la app móvil, la web y la base de datos.
+Me encargué de todo el proyecto: la app móvil, la web y la base de datos.
 
 ## Qué puede hacer una persona
 
@@ -23,6 +30,12 @@ Desarrollé la app móvil, la web y la base de datos.
 - **Enseñar el resultado:** tu vídeo queda enlazado al tutorial original.
 - **Participar:** comentarios, guardados, perfiles, seguir a otras personas, denuncias y bloqueos.
 - **Entrar sin cuenta:** el modo invitado deja ver el contenido y solo pide registrarse cuando hace falta.
+
+## Qué tiene la web
+
+- **Presenta la app** con un vídeo, pantallas reales y una lista de espera.
+- **Abre los looks compartidos:** quien recibe un enlace puede ver el vídeo sin instalar nada.
+- **Está en español e inglés** y se adapta al móvil y al ordenador.
 
 ## Retos y cómo los resolví
 
